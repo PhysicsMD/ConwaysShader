@@ -1,6 +1,6 @@
 # Base Tauri + Svelte Application
 
-A Tauri + Svelte + TypeScript desktop application.
+A Tauri + Svelte + TypeScript desktop application. You may also want to rename the base_app_lib in the rust project located in Cargo.toml and main.rs.
 
 ## Prerequisites
 
