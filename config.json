@@ -1,0 +1,27 @@
+{
+  "app": {
+    "name": "base-app",
+    "displayName": "Base App",
+    "version": "0.0.1",
+    "description": "An application Base",
+    "identifier": "com.base-app.app",
+    "author": "No Name",
+    "license": "MIT"
+  },
+  "window": {
+    "title": "Base App",
+    "width": 850,
+    "height": 675,
+    "resizable": false,
+    "fullscreen": false,
+    "maximizable": false
+  },
+  "build": {
+    "devUrl": "http://localhost:5173",
+    "frontendDist": "../dist"
+  },
+  "development": {
+    "devCommand": "pnpm dev",
+    "buildCommand": "pnpm build"
+  }
+} 
